@@ -1,0 +1,58 @@
+name: Fabriquer les images
+
+# Se lance tout seul quand les textes des posts changent.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/render.mjs"
+      - "scripts/video.mjs"
+      - "content/style.json"
+      - "assets/**"
+  workflow_dispatch:
+    inputs:
+      tout:
+        description: "Refaire toutes les images (sinon : seulement les nouveaux posts)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - name: Fabriquer les images
+        run: node scripts/render.mjs ${{ (github.event.inputs.tout == 'true' || github.event_name == 'push') && '--all' || '' }}
+      - name: Fabriquer les Reels
+        run: |
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          node scripts/video.mjs
+      - name: Enregistrer les images
+        run: |
+          git config user.name "focus-hacks-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output
+          git diff --cached --quiet || (git commit -m "Images mises à jour" && git pull --rebase && git push)
+      # Met les images et les vidéos en ligne sur GitHub Pages (Instagram va les chercher là).
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - uses: actions/deploy-pages@v4

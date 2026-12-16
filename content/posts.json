@@ -1,0 +1,2349 @@
+{
+  "_aide": "File d'attente des posts. Le robot publie le premier post qui n'est pas encore dans state/published.json, dans l'ordre de cette liste. [[mot]] = mot en jaune. keys = touches dessinées comme des touches de clavier.",
+  "posts": [
+    {
+      "id": "01-raccourcis-top5",
+      "theme": "top5",
+      "cover": {
+        "title": "5 raccourcis clavier qui te font gagner du temps [[tous les jours]]",
+        "subtitle": "Le n°2 va changer ta façon de copier-coller"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Rouvrir l'onglet que tu viens de fermer",
+          "keys": [
+            "Ctrl",
+            "Maj",
+            "T"
+          ],
+          "text": "Marche sur Chrome, Firefox et Edge."
+        },
+        {
+          "num": 2,
+          "title": "Voir tout ce que tu as copié",
+          "keys": [
+            "Windows",
+            "V"
+          ],
+          "text": "L'historique de ton presse-papiers. La 1re fois, clique sur « Activer »."
+        },
+        {
+          "num": 3,
+          "title": "Capturer une zone de l'écran",
+          "keys": [
+            "Windows",
+            "Maj",
+            "S"
+          ],
+          "text": "Tu sélectionnes la zone, elle est copiée. Plus besoin de recadrer."
+        },
+        {
+          "num": 4,
+          "title": "Effacer un mot entier d'un coup",
+          "keys": [
+            "Ctrl",
+            "Retour arrière"
+          ],
+          "text": "Fini d'appuyer 10 fois sur la touche pour effacer."
+        },
+        {
+          "num": 5,
+          "title": "Afficher le bureau instantanément",
+          "keys": [
+            "Windows",
+            "D"
+          ],
+          "text": "Réappuie pour retrouver toutes tes fenêtres."
+        }
+      ],
+      "end": {
+        "note": "Sur Mac : Cmd + Maj + T pour l'onglet, Cmd + Maj + 4 pour la capture."
+      },
+      "caption": "5 raccourcis qui font gagner quelques secondes… des dizaines de fois par jour ⏱️\n\nLe n°2 (Windows + V) est celui que presque personne ne connaît, et pourtant tout le monde copie-colle.\n\n📌 Enregistre ce post et teste-les aujourd'hui.\n\n👇 Tu en connaissais combien sur les 5 ?",
+      "hashtags": [
+        "raccourcisclavier",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "astucewindows",
+        "bureautique",
+        "organisation",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "02-gmail-fonctions-cachees",
+      "theme": "outil",
+      "cover": {
+        "title": "2 fonctions cachées de [[Gmail]] que personne n'utilise",
+        "subtitle": "La 2e peut te sauver d'un mail gênant"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Programmer un mail",
+          "text": "Clique sur la petite flèche à côté de « Envoyer », puis sur « Programmer l'envoi »."
+        },
+        {
+          "title": "Pourquoi c'est utile",
+          "text": "Écris tes mails quand tu as le temps (le soir), ils partent à [[9 h le lendemain]]. Personne ne sait quand tu les as écrits."
+        },
+        {
+          "num": 2,
+          "title": "Annuler un mail déjà envoyé",
+          "text": "Roue dentée → « Voir tous les paramètres » → Général → « Annuler l'envoi »."
+        },
+        {
+          "title": "Choisis 30 secondes",
+          "text": "Après chaque envoi, tu as [[30 secondes]] pour cliquer sur « Annuler ». Oubli de pièce jointe, mauvais destinataire : rattrapé."
+        }
+      ],
+      "end": {
+        "note": "100 % gratuit, inclus dans tous les comptes Gmail."
+      },
+      "caption": "Ces 2 fonctions sont dans ton Gmail depuis des années… et elles sont gratuites 📩\n\n1️⃣ Programmer l'envoi : tu écris quand tu veux, le mail part quand tu veux.\n2️⃣ Annuler l'envoi : 30 secondes pour rattraper une erreur.\n\n📌 Enregistre pour ton prochain mail important.\n\n👇 Ça t'est déjà arrivé d'oublier une pièce jointe ?",
+      "hashtags": [
+        "gmail",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "mail",
+        "organisation",
+        "astucesduquotidien",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "03-ilovepdf",
+      "theme": "outil",
+      "cover": {
+        "title": "Ce site gratuit règle [[tous tes problèmes]] de PDF",
+        "subtitle": "Sans inscription, sans logiciel à installer"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le site : iLovePDF.com",
+          "text": "Gratuit, directement dans ton navigateur, sur ordinateur ou téléphone."
+        },
+        {
+          "num": 2,
+          "title": "Fusionner",
+          "text": "Plusieurs PDF → [[un seul fichier]]. Parfait pour un dossier administratif."
+        },
+        {
+          "num": 3,
+          "title": "Compresser",
+          "text": "Ton PDF est trop lourd pour un mail ? Il le réduit en quelques secondes."
+        },
+        {
+          "num": 4,
+          "title": "PDF → Word",
+          "text": "Tu reçois un PDF à modifier ? Convertis-le en Word et [[modifie-le]] normalement."
+        },
+        {
+          "num": 5,
+          "title": "Signer",
+          "text": "Signe un document en ligne, sans imprimer ni scanner."
+        }
+      ],
+      "end": {
+        "note": "Version gratuite avec quelques limites (nombre de fichiers par jour). Largement suffisant au quotidien."
+      },
+      "caption": "Imprimer, signer, scanner, renvoyer… c'est fini 🙅\n\niLovePDF fait tout ça gratuitement, dans ton navigateur :\n✅ Fusionner\n✅ Compresser\n✅ Convertir en Word\n✅ Signer\n\n📌 Enregistre, tu en auras besoin un jour.\n\n👇 C'est quoi ton pire souvenir avec un PDF ?",
+      "hashtags": [
+        "pdf",
+        "outilsgratuits",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "administratif",
+        "sitesutiles",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "04-regle-2-minutes",
+      "theme": "methode",
+      "cover": {
+        "title": "La règle qui vide ta to-do list [[sans effort]]",
+        "subtitle": "Tu l'apprends en 10 secondes"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "La règle des 2 minutes",
+          "text": "Si une tâche prend [[moins de 2 minutes]], fais-la tout de suite."
+        },
+        {
+          "num": 2,
+          "title": "Exemples",
+          "text": "Répondre à un mail court. Ranger un fichier. Payer une facture. Envoyer un document."
+        },
+        {
+          "num": 3,
+          "title": "Et si ça prend plus de 2 minutes ?",
+          "text": "Note-la et [[planifie-la]] dans ton agenda. Ne la laisse pas flotter dans ta tête."
+        },
+        {
+          "num": 4,
+          "title": "Le résultat",
+          "text": "Moins de petites choses qui s'accumulent, et l'esprit libre pour les vraies tâches."
+        }
+      ],
+      "end": {
+        "note": "Méthode popularisée par David Allen (Getting Things Done)."
+      },
+      "caption": "Les petites tâches ne sont pas difficiles. C'est le fait de les repousser qui les rend lourdes 🧠\n\nLa règle des 2 minutes : si ça prend moins de 2 minutes, fais-le maintenant. Sinon, planifie-le.\n\n📌 Enregistre et teste-la dès aujourd'hui.\n\n👇 Quelle petite tâche tu repousses depuis trop longtemps ?",
+      "hashtags": [
+        "productivite",
+        "organisation",
+        "methode",
+        "gagnerdutemps",
+        "todolist",
+        "developpementpersonnel",
+        "motivation",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "05-onglet-ferme",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Tu as fermé un onglet [[par erreur]] ?",
+        "subtitle": "Pas besoin de fouiller dans l'historique"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Appuie sur",
+          "keys": [
+            "Ctrl",
+            "Maj",
+            "T"
+          ],
+          "text": "Sur Mac : Cmd + Maj + T."
+        },
+        {
+          "num": 2,
+          "title": "L'onglet revient",
+          "text": "À la bonne page, avec son [[historique]] (retour arrière compris)."
+        },
+        {
+          "num": 3,
+          "title": "Appuie encore",
+          "text": "Les onglets fermés avant reviennent, [[dans l'ordre]]. Ça marche même pour une fenêtre entière fermée."
+        }
+      ],
+      "end": {
+        "note": "Fonctionne sur Chrome, Firefox et Edge."
+      },
+      "caption": "Le réflexe à avoir quand tu fermes le mauvais onglet 😅\n\nCtrl + Maj + T (Cmd + Maj + T sur Mac), et il revient.\n\n📤 Envoie ça à quelqu'un qui ferme toujours le mauvais onglet.\n\n👇 Tu connaissais ?",
+      "hashtags": [
+        "raccourcisclavier",
+        "astuceinformatique",
+        "chrome",
+        "productivite",
+        "gagnerdutemps",
+        "astucesduquotidien",
+        "navigateur",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "06-notebooklm",
+      "theme": "outil",
+      "cover": {
+        "title": "L'outil gratuit de Google qui transforme tes documents [[en podcast]]",
+        "subtitle": "Idéal pour réviser ou comprendre un dossier vite"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le site : NotebookLM",
+          "text": "notebooklm.google.com. Gratuit avec un simple compte Google."
+        },
+        {
+          "num": 2,
+          "title": "Ajoute tes sources",
+          "text": "PDF, Google Docs, pages web, vidéos YouTube… [[tes propres documents]]."
+        },
+        {
+          "num": 3,
+          "title": "Pose tes questions",
+          "text": "Il répond [[uniquement à partir de tes documents]] et indique d'où vient chaque réponse."
+        },
+        {
+          "num": 4,
+          "title": "Le résumé audio",
+          "text": "Un clic, et il crée une discussion audio qui résume tes documents. À écouter dans les transports."
+        }
+      ],
+      "end": {
+        "note": "Vérifie toujours les infos importantes : une IA peut se tromper."
+      },
+      "caption": "Un cours de 40 pages ? Un dossier à comprendre avant une réunion ? 🎧\n\nNotebookLM (gratuit, de Google) lit tes documents, répond à tes questions et peut même en faire un résumé audio.\n\n📌 Enregistre pour ta prochaine révision ou réunion.\n\n👇 Tu l'utiliserais pour quoi ?",
+      "hashtags": [
+        "intelligenceartificielle",
+        "outilsgratuits",
+        "ia",
+        "etudiant",
+        "productivite",
+        "google",
+        "gagnerdutemps",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "07-sites-favoris-top5",
+      "theme": "top5",
+      "cover": {
+        "title": "5 sites 100 % gratuits qui devraient être [[dans tes favoris]]",
+        "subtitle": "Le 4e va te faire gagner un temps fou"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Pomofocus.io",
+          "text": "Un minuteur pour travailler par [[sessions de 25 minutes]]. Simple et redoutable contre la procrastination."
+        },
+        {
+          "num": 2,
+          "title": "DeepL.com",
+          "text": "Des traductions qui sonnent [[naturelles]]. Parfait pour tes mails en anglais."
+        },
+        {
+          "num": 3,
+          "title": "Excalidraw.com",
+          "text": "Un tableau blanc en ligne pour faire des schémas propres en 2 minutes."
+        },
+        {
+          "num": 4,
+          "title": "Remove.bg",
+          "text": "Retire le fond d'une photo [[en 1 clic]]. Gratuit en qualité standard."
+        },
+        {
+          "num": 5,
+          "title": "Google Keep",
+          "text": "Notes et listes synchronisées entre ton téléphone et ton ordinateur."
+        }
+      ],
+      "end": {
+        "note": "Tous utilisables gratuitement, sans carte bancaire."
+      },
+      "caption": "5 sites gratuits que j'aurais aimé connaître plus tôt 💡\n\n⏱️ Pomofocus : se concentrer\n🌍 DeepL : traduire\n✏️ Excalidraw : schématiser\n🖼️ Remove.bg : détourer\n📝 Google Keep : tout noter\n\n📌 Enregistre et partage à un collègue.\n\n👇 Lequel tu vas tester en premier ?",
+      "hashtags": [
+        "sitesutiles",
+        "outilsgratuits",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "organisation",
+        "bureautique",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "08-matrice-eisenhower",
+      "theme": "methode",
+      "cover": {
+        "title": "Tu ne sais pas [[par quoi commencer]] ?",
+        "subtitle": "Utilise cette grille de 4 cases"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Urgent + important",
+          "text": "[[Fais-le maintenant.]] Exemple : un dossier à rendre aujourd'hui."
+        },
+        {
+          "num": 2,
+          "title": "Important, pas urgent",
+          "text": "[[Planifie-le.]] C'est là que se trouvent tes vrais progrès."
+        },
+        {
+          "num": 3,
+          "title": "Urgent, pas important",
+          "text": "[[Délègue-le]] si tu peux. Sinon, fais-le vite."
+        },
+        {
+          "num": 4,
+          "title": "Ni l'un ni l'autre",
+          "text": "[[Supprime-le.]] Oui, vraiment."
+        }
+      ],
+      "end": {
+        "note": "C'est la matrice d'Eisenhower. Refais l'exercice chaque lundi matin."
+      },
+      "caption": "Quand tout semble urgent, plus rien n'avance 😵\n\nLa matrice d'Eisenhower trie tes tâches en 4 cases : faire, planifier, déléguer, supprimer.\n\n📌 Enregistre et fais l'exercice lundi matin.\n\n👇 Dans quelle case tu passes le plus de temps ?",
+      "hashtags": [
+        "productivite",
+        "organisation",
+        "methode",
+        "gestiondutemps",
+        "priorites",
+        "developpementpersonnel",
+        "travail",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "09-presse-papiers",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Tu copies-colles encore [[une chose à la fois]] ?",
+        "subtitle": "Windows cache une fonction pour ça"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Appuie sur",
+          "keys": [
+            "Windows",
+            "V"
+          ],
+          "text": "La 1re fois, clique sur « Activer »."
+        },
+        {
+          "num": 2,
+          "title": "Tout est gardé",
+          "text": "Tes derniers textes et images copiés s'affichent. Clique sur celui que tu veux [[coller]]."
+        },
+        {
+          "num": 3,
+          "title": "Épingle tes favoris",
+          "text": "Adresse, numéro, phrase que tu tapes souvent : [[épingle-les]], ils restent même après redémarrage."
+        }
+      ],
+      "end": {
+        "note": "Disponible sur Windows 10 et Windows 11."
+      },
+      "caption": "Copier, aller coller, revenir, recopier, retourner coller… 🔁\n\nAvec Windows + V, tu copies plusieurs choses d'affilée et tu les colles quand tu veux.\n\n📌 Enregistre et active-le tout de suite.\n\n👇 Tu copies-colles quoi le plus souvent au travail ?",
+      "hashtags": [
+        "raccourcisclavier",
+        "astucewindows",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "bureautique",
+        "windows11",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "10-prompt-mail-difficile",
+      "theme": "outil",
+      "cover": {
+        "title": "Le prompt IA gratuit qui écrit [[tes mails difficiles]]",
+        "subtitle": "Relance, refus, réclamation : réglé en 1 minute"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Ouvre une IA gratuite",
+          "text": "ChatGPT, Claude ou Gemini : la version gratuite suffit."
+        },
+        {
+          "num": 2,
+          "title": "Copie ce prompt",
+          "text": "« Écris un mail [[poli et court]] pour [ta situation]. Ton : professionnel mais chaleureux. Propose 2 versions. »"
+        },
+        {
+          "num": 3,
+          "title": "Exemple",
+          "text": "[ta situation] = « relancer un client qui n'a pas payé sa facture depuis 3 semaines »."
+        },
+        {
+          "num": 4,
+          "title": "Relis avant d'envoyer",
+          "text": "Ajuste les détails et [[ne mets jamais d'infos confidentielles]] dans une IA."
+        }
+      ],
+      "end": {
+        "note": "Enregistre ce post pour avoir le prompt sous la main."
+      },
+      "caption": "Le mail que tu repousses depuis 3 jours, écrit en 1 minute ✍️\n\nLe prompt :\n« Écris un mail poli et court pour [ta situation]. Ton : professionnel mais chaleureux. Propose 2 versions. »\n\n📌 Enregistre ce prompt pour ton prochain mail difficile.\n\n👇 C'est quoi le mail que tu redoutes le plus d'écrire ?",
+      "hashtags": [
+        "intelligenceartificielle",
+        "chatgpt",
+        "ia",
+        "prompt",
+        "productivite",
+        "mail",
+        "gagnerdutemps",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "11-excel-top5",
+      "theme": "top5",
+      "cover": {
+        "title": "5 raccourcis Excel que [[l'école ne t'a jamais appris]]",
+        "subtitle": "Le n°2 fait le travail à ta place"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Somme automatique",
+          "keys": [
+            "Alt",
+            "="
+          ],
+          "text": "Sous une colonne de chiffres : le total s'écrit tout seul."
+        },
+        {
+          "num": 2,
+          "title": "Remplissage instantané",
+          "keys": [
+            "Ctrl",
+            "E"
+          ],
+          "text": "Tape 1 ou 2 exemples, Excel [[devine la suite]] pour toute la colonne."
+        },
+        {
+          "num": 3,
+          "title": "Répéter la dernière action",
+          "keys": [
+            "F4"
+          ],
+          "text": "Et dans une formule, il ajoute les $ pour figer une cellule."
+        },
+        {
+          "num": 4,
+          "title": "Aller au bout des données",
+          "keys": [
+            "Ctrl",
+            "Flèche"
+          ],
+          "text": "Ajoute Maj pour [[tout sélectionner]] jusqu'au bout."
+        },
+        {
+          "num": 5,
+          "title": "Format de cellule",
+          "keys": [
+            "Ctrl",
+            "1"
+          ],
+          "text": "Dates, nombres, bordures : tout est au même endroit."
+        }
+      ],
+      "end": {
+        "note": "Sur certains ordinateurs portables, F4 se fait avec Fn + F4."
+      },
+      "caption": "Excel peut faire une bonne partie du travail à ta place, encore faut-il connaître les bonnes touches 📊\n\nMon préféré : Ctrl + E. Tu donnes 2 exemples, il remplit toute la colonne.\n\n📌 Enregistre et garde-le pour ton prochain tableau.\n\n👇 Tu passes combien de temps sur Excel par semaine ?",
+      "hashtags": [
+        "excel",
+        "astuceexcel",
+        "raccourcisclavier",
+        "bureautique",
+        "productivite",
+        "gagnerdutemps",
+        "tableur",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "12-planifier-semaine",
+      "theme": "methode",
+      "cover": {
+        "title": "Planifie ta semaine [[en 10 minutes]]",
+        "subtitle": "La méthode gratuite que j'utilise chaque dimanche"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Ouvre Google Agenda",
+          "text": "Gratuit avec un compte Google, sur ordinateur et téléphone."
+        },
+        {
+          "num": 2,
+          "title": "Choisis 3 priorités",
+          "text": "Pas 10. [[Trois.]] Ce qui ferait de ta semaine une réussite."
+        },
+        {
+          "num": 3,
+          "title": "Bloque un créneau pour chacune",
+          "text": "Comme un [[rendez-vous]] avec toi-même. Personne ne le déplace."
+        },
+        {
+          "num": 4,
+          "title": "Garde de la marge",
+          "text": "30 minutes libres chaque jour pour les imprévus."
+        },
+        {
+          "num": 5,
+          "title": "Vendredi : le bilan",
+          "text": "Qu'est-ce qui a marché ? Qu'est-ce que tu changes la semaine prochaine ?"
+        }
+      ],
+      "end": {
+        "note": "Ça s'appelle le time blocking. Teste-le une semaine."
+      },
+      "caption": "Une to-do list te dit QUOI faire. Un agenda te dit QUAND le faire 📅\n\n3 priorités, 3 créneaux bloqués, 30 min de marge par jour. C'est tout.\n\n📌 Enregistre et fais-le ce soir.\n\n👇 C'est quoi ta priorité n°1 cette semaine ?",
+      "hashtags": [
+        "productivite",
+        "organisation",
+        "timeblocking",
+        "gestiondutemps",
+        "googleagenda",
+        "planning",
+        "methode",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "13-coller-sans-format",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Le raccourci qui t'évite de [[refaire la mise en forme]] après un copier-coller",
+        "subtitle": "Fini le texte avec la mauvaise police"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le problème",
+          "text": "Tu colles un texte… et il garde [[la police, la taille et la couleur]] d'origine."
+        },
+        {
+          "num": 2,
+          "title": "La solution",
+          "keys": [
+            "Ctrl",
+            "Maj",
+            "V"
+          ],
+          "text": "Le texte se colle [[sans sa mise en forme]], au style de ton document."
+        },
+        {
+          "num": 3,
+          "title": "Où ça marche",
+          "text": "Chrome, Edge, Google Docs, Gmail… Sur Mac : Cmd + Option + Maj + V."
+        }
+      ],
+      "end": {
+        "note": "Teste-le sur ton prochain copier-coller depuis un site web."
+      },
+      "caption": "Copier un texte d'internet et passer 2 minutes à remettre la bonne police… 🙃\n\nCtrl + Maj + V colle le texte brut, sans la mise en forme.\n\n📌 Enregistre ce raccourci.\n\n👇 Il y a un raccourci que tu utilises 50 fois par jour ?",
+      "hashtags": [
+        "raccourcisclavier",
+        "astuceinformatique",
+        "bureautique",
+        "productivite",
+        "gagnerdutemps",
+        "googledocs",
+        "astucesduquotidien",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "14-squoosh",
+      "theme": "outil",
+      "cover": {
+        "title": "Ta photo est trop lourde pour l'envoyer ? Ce site gratuit [[règle ça en 5 secondes]]",
+        "subtitle": "Sans perte de qualité visible"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le site : Squoosh.app",
+          "text": "Créé par Google. Gratuit, sans inscription."
+        },
+        {
+          "num": 2,
+          "title": "Glisse ta photo",
+          "text": "Elle est traitée [[sur ton ordinateur]] : elle n'est pas envoyée sur un serveur."
+        },
+        {
+          "num": 3,
+          "title": "Règle la qualité",
+          "text": "Compare avant / après avec le curseur et regarde le poids [[fondre]]."
+        },
+        {
+          "num": 4,
+          "title": "Télécharge",
+          "text": "Une image bien plus légère, prête pour un mail, un site ou un formulaire."
+        }
+      ],
+      "end": {
+        "note": "Parfait pour les formulaires qui refusent les fichiers trop lourds."
+      },
+      "caption": "« Fichier trop volumineux » : le message le plus énervant d'internet 😤\n\nSquoosh (gratuit, de Google) réduit le poids de tes images en quelques secondes, directement dans ton navigateur.\n\n📌 Enregistre pour la prochaine fois.\n\n👇 Ça t'arrive souvent ?",
+      "hashtags": [
+        "outilsgratuits",
+        "sitesutiles",
+        "astuceinformatique",
+        "photo",
+        "productivite",
+        "gagnerdutemps",
+        "google",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "15-avant-10h",
+      "theme": "methode",
+      "cover": {
+        "title": "Ce que font les gens productifs [[avant 10 h]]",
+        "subtitle": "Et ce n'est pas se lever à 5 h"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "La veille au soir",
+          "text": "Ils choisissent [[une seule tâche]] : la plus importante, ou celle qu'ils repoussent."
+        },
+        {
+          "num": 2,
+          "title": "Le matin",
+          "text": "Ils la font [[en premier]], avant d'ouvrir leurs mails."
+        },
+        {
+          "num": 3,
+          "title": "Sans distraction",
+          "text": "Téléphone loin, notifications coupées, 25 à 90 minutes de concentration."
+        },
+        {
+          "num": 4,
+          "title": "Le résultat",
+          "text": "À 10 h, le plus dur est fait. Le reste de la journée paraît [[léger]]."
+        }
+      ],
+      "end": {
+        "note": "Cette méthode s'appelle « manger la grenouille », de Brian Tracy."
+      },
+      "caption": "Ouvrir ses mails en arrivant, c'est laisser les autres décider de ta journée 📬\n\nChoisis ta tâche la plus dure la veille. Fais-la en premier le matin. Le reste suit.\n\n📌 Enregistre et teste demain matin.\n\n👇 Ce serait quoi, ta « grenouille » de demain ?",
+      "hashtags": [
+        "productivite",
+        "routinematinale",
+        "organisation",
+        "methode",
+        "gestiondutemps",
+        "concentration",
+        "developpementpersonnel",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "16-saisie-vocale",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Tu tapes encore tes comptes rendus [[à la main]] ?",
+        "subtitle": "Il y a 3 fois plus rapide, et c'est gratuit"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Ouvre Google Docs",
+          "text": "Dans le navigateur [[Chrome]], avec ton compte Google."
+        },
+        {
+          "num": 2,
+          "title": "Lance la saisie vocale",
+          "keys": [
+            "Ctrl",
+            "Maj",
+            "S"
+          ],
+          "text": "Ou menu Outils → Saisie vocale."
+        },
+        {
+          "num": 3,
+          "title": "Parle",
+          "text": "Clique sur le micro et parle normalement : [[le texte s'écrit tout seul]]. Relis et corrige à la fin."
+        }
+      ],
+      "end": {
+        "note": "Parfait pour les comptes rendus, les idées et les brouillons."
+      },
+      "caption": "On parle environ 3 fois plus vite qu'on ne tape 🎙️\n\nGoogle Docs a une saisie vocale gratuite : Ctrl + Maj + S, tu parles, le texte s'écrit.\n\n📌 Enregistre pour ton prochain compte rendu.\n\n👇 Tu l'utiliserais pour quoi ?",
+      "hashtags": [
+        "googledocs",
+        "astuceinformatique",
+        "raccourcisclavier",
+        "productivite",
+        "gagnerdutemps",
+        "bureautique",
+        "dictee",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "17-pomodoro",
+      "theme": "methode",
+      "cover": {
+        "title": "La technique de la [[tomate]] qui t'empêche de procrastiner",
+        "subtitle": "Inventée par un étudiant italien"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Choisis une seule tâche",
+          "text": "Une seule. Pas trois en même temps."
+        },
+        {
+          "num": 2,
+          "title": "Travaille 25 minutes",
+          "text": "Sans téléphone, sans mails. [[Rien que la tâche.]]"
+        },
+        {
+          "num": 3,
+          "title": "Fais 5 minutes de pause",
+          "text": "Lève-toi, bois de l'eau, regarde ailleurs qu'un écran."
+        },
+        {
+          "num": 4,
+          "title": "Recommence 4 fois",
+          "text": "Puis prends une vraie pause de 15 à 30 minutes."
+        },
+        {
+          "num": 5,
+          "title": "Le minuteur gratuit",
+          "text": "Pomofocus.io fait le décompte pour toi, dans ton navigateur."
+        }
+      ],
+      "end": {
+        "note": "C'est la technique Pomodoro (« tomate » en italien), créée par Francesco Cirillo."
+      },
+      "caption": "Commencer est le plus dur. 25 minutes, ça paraît faisable 🍅\n\nLa technique Pomodoro : 25 min de travail, 5 min de pause, 4 fois de suite.\n\n📌 Enregistre et teste-la sur ta prochaine tâche.\n\n👇 Tu tiens combien de temps sans regarder ton téléphone ?",
+      "hashtags": [
+        "pomodoro",
+        "productivite",
+        "concentration",
+        "procrastination",
+        "methode",
+        "gestiondutemps",
+        "etudiant",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "18-panneau-emojis",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Tu cherches encore tes emojis [[sur Google]] pour les copier ?",
+        "subtitle": "Ton PC a un clavier d'emojis caché"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Appuie sur",
+          "keys": [
+            "Windows",
+            "."
+          ],
+          "text": "Le panneau d'emojis s'ouvre là où tu écris."
+        },
+        {
+          "num": 2,
+          "title": "Tape un mot",
+          "text": "Écris « cœur », « feu » ou « ok » pour [[trouver l'emoji]] en une seconde."
+        },
+        {
+          "num": 3,
+          "title": "Bonus",
+          "text": "Le même panneau contient les GIF, les symboles (€, ©, →) et l'historique de tes emojis."
+        }
+      ],
+      "end": {
+        "note": "Sur Mac : Ctrl + Cmd + Espace."
+      },
+      "caption": "Arrête d'ouvrir Google pour copier un emoji 😅\n\nWindows + point ouvre un panneau d'emojis partout : mails, Word, Teams, navigateur.\n\n📌 Enregistre et essaie maintenant.\n\n👇 C'est quoi ton emoji le plus utilisé ?",
+      "hashtags": [
+        "astucewindows",
+        "raccourcisclavier",
+        "astuceinformatique",
+        "emoji",
+        "productivite",
+        "bureautique",
+        "windows11",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "19-excalidraw",
+      "theme": "outil",
+      "cover": {
+        "title": "Le tableau blanc gratuit qui rend tes schémas [[propres en 2 minutes]]",
+        "subtitle": "Sans compte, sans téléchargement"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le site : Excalidraw.com",
+          "text": "Gratuit, il s'ouvre directement dans ton navigateur."
+        },
+        {
+          "num": 2,
+          "title": "Dessine en quelques clics",
+          "text": "Rectangles, flèches, texte : tout a un style [[« dessiné à la main »]] très lisible."
+        },
+        {
+          "num": 3,
+          "title": "Travaille à plusieurs",
+          "text": "Bouton « Partager » : tes collègues dessinent avec toi en direct."
+        },
+        {
+          "num": 4,
+          "title": "Exporte",
+          "text": "En image PNG pour une présentation, un mail ou un document."
+        }
+      ],
+      "end": {
+        "note": "Parfait pour expliquer un process, une organisation ou une idée."
+      },
+      "caption": "Un schéma vaut mieux qu'un long mail ✏️\n\nExcalidraw : un tableau blanc gratuit, sans compte, où même les schémas faits vite ont l'air soignés.\n\n📌 Enregistre pour ta prochaine réunion.\n\n👇 Tu fais tes schémas avec quoi aujourd'hui ?",
+      "hashtags": [
+        "outilsgratuits",
+        "sitesutiles",
+        "productivite",
+        "organisation",
+        "teletravail",
+        "astuceinformatique",
+        "gagnerdutemps",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "20-prompts-ia-top5",
+      "theme": "top5",
+      "cover": {
+        "title": "5 prompts IA gratuits qui font gagner [[1 h par semaine]]",
+        "subtitle": "À copier dans ChatGPT, Claude ou Gemini"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Résumer",
+          "text": "« Résume ce texte en 5 points clés, avec les actions à faire : [texte] »"
+        },
+        {
+          "num": 2,
+          "title": "Organiser tes notes",
+          "text": "« Transforme ces notes en plan clair avec des titres : [notes] »"
+        },
+        {
+          "num": 3,
+          "title": "Raccourcir",
+          "text": "« Réécris ce message en 2 fois plus court, sans perdre l'info : [message] »"
+        },
+        {
+          "num": 4,
+          "title": "Extraire les tâches",
+          "text": "« Liste toutes les tâches et dates présentes dans ce mail : [mail] »"
+        },
+        {
+          "num": 5,
+          "title": "Préparer une réunion",
+          "text": "« Donne-moi 5 questions à poser dans une réunion sur [sujet] »"
+        }
+      ],
+      "end": {
+        "note": "Ne colle jamais d'informations confidentielles dans une IA."
+      },
+      "caption": "5 prompts à garder sous la main 🤖\n\nRésumer, organiser, raccourcir, extraire les tâches, préparer une réunion. Les versions gratuites des IA suffisent.\n\n📌 Enregistre ce post : c'est ta boîte à prompts.\n\n👇 Tu utilises l'IA pour quoi au travail ?",
+      "hashtags": [
+        "intelligenceartificielle",
+        "chatgpt",
+        "prompt",
+        "ia",
+        "productivite",
+        "gagnerdutemps",
+        "travail",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "21-gmail-recherche",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Retrouve n'importe quelle [[pièce jointe]] Gmail en 5 secondes",
+        "subtitle": "Sans faire défiler 3 ans de mails"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Toutes les pièces jointes",
+          "text": "Tape dans la recherche Gmail : [[has:attachment]]"
+        },
+        {
+          "num": 2,
+          "title": "Un type de fichier",
+          "text": "[[filename:pdf]] ou filename:xlsx pour un format précis."
+        },
+        {
+          "num": 3,
+          "title": "Les gros fichiers",
+          "text": "[[larger:10M]] pour retrouver ceux de plus de 10 Mo (et libérer de la place)."
+        },
+        {
+          "num": 4,
+          "title": "Combine-les",
+          "text": "Exemple : from:marie has:attachment filename:pdf"
+        }
+      ],
+      "end": {
+        "note": "Fonctionne dans Gmail sur ordinateur et sur l'application."
+      },
+      "caption": "« Tu peux me renvoyer le PDF de mars ? » Plus jamais 🔍\n\nLes filtres de recherche Gmail retrouvent une pièce jointe en quelques secondes.\n\n📌 Enregistre, tu en auras besoin cette semaine.\n\n👇 Tu as combien de mails non lus ?",
+      "hashtags": [
+        "gmail",
+        "astuceinformatique",
+        "mail",
+        "productivite",
+        "gagnerdutemps",
+        "organisation",
+        "bureautique",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "22-bitwarden",
+      "theme": "outil",
+      "cover": {
+        "title": "Tu utilises le même mot de passe [[partout]] ?",
+        "subtitle": "Voici la solution gratuite"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le problème",
+          "text": "Si un seul site se fait pirater, [[tous tes comptes]] sont en danger."
+        },
+        {
+          "num": 2,
+          "title": "L'outil : Bitwarden",
+          "text": "Un coffre-fort de mots de passe gratuit, sur ordinateur et téléphone."
+        },
+        {
+          "num": 3,
+          "title": "Il crée les mots de passe",
+          "text": "Longs, uniques, impossibles à deviner. Tu n'as pas à les retenir."
+        },
+        {
+          "num": 4,
+          "title": "Il les remplit pour toi",
+          "text": "Un seul mot de passe à retenir : celui de ton coffre."
+        }
+      ],
+      "end": {
+        "note": "Version gratuite : mots de passe illimités, sur tous tes appareils."
+      },
+      "caption": "Un mot de passe pour tout, c'est une seule clé pour toutes tes portes 🔐\n\nBitwarden (gratuit) crée et retient des mots de passe uniques pour chaque site.\n\n📌 Enregistre et installe-le ce week-end.\n\n👇 Tu as combien de mots de passe différents ? Sois honnête 😅",
+      "hashtags": [
+        "cybersecurite",
+        "motdepasse",
+        "outilsgratuits",
+        "securite",
+        "astuceinformatique",
+        "productivite",
+        "numerique",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "23-regle-1-3-5",
+      "theme": "methode",
+      "cover": {
+        "title": "J'ai arrêté les to-do lists de 30 lignes. Voici ce que je fais [[à la place]]",
+        "subtitle": "Une liste qui se termine vraiment"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "1 grosse tâche",
+          "text": "Celle qui compte le plus aujourd'hui."
+        },
+        {
+          "num": 2,
+          "title": "3 tâches moyennes",
+          "text": "Importantes, mais plus courtes."
+        },
+        {
+          "num": 3,
+          "title": "5 petites tâches",
+          "text": "Mails, appels, rangement : moins de 15 min chacune."
+        },
+        {
+          "num": 4,
+          "title": "Et c'est tout",
+          "text": "9 tâches maximum. Le reste attend demain. Tu finis enfin [[ta liste]]."
+        }
+      ],
+      "end": {
+        "note": "C'est la règle du 1-3-5."
+      },
+      "caption": "Une to-do list de 30 lignes, c'est une liste qu'on ne finit jamais 📝\n\nLa règle du 1-3-5 : 1 grosse tâche, 3 moyennes, 5 petites. Pas plus.\n\n📌 Enregistre et fais ta liste de demain comme ça.\n\n👇 Combien de lignes fait ta to-do list en ce moment ?",
+      "hashtags": [
+        "todolist",
+        "productivite",
+        "organisation",
+        "methode",
+        "gestiondutemps",
+        "motivation",
+        "travail",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "24-texte-photo",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Copie le texte d'une photo [[en 3 secondes]]",
+        "subtitle": "Sans rien installer, sur ton téléphone"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Sur iPhone",
+          "text": "Ouvre la photo, [[appuie longuement sur le texte]] : tu peux le sélectionner et le copier."
+        },
+        {
+          "num": 2,
+          "title": "Sur Android",
+          "text": "Ouvre la photo dans Google Photos, puis touche [[« Lens »]] et « Texte »."
+        },
+        {
+          "num": 3,
+          "title": "Ça marche aussi en direct",
+          "text": "Vise un document avec l'appareil photo : le texte est reconnu sans prendre la photo."
+        }
+      ],
+      "end": {
+        "note": "Idéal pour un numéro de série, une adresse, un tableau blanc ou un code Wi-Fi."
+      },
+      "caption": "Recopier un texte d'une photo lettre par lettre ? C'est fini 📸\n\niPhone : appui long sur le texte. Android : Google Lens. Tu copies, tu colles.\n\n📌 Enregistre et teste sur ta dernière photo.\n\n👇 Tu l'utiliserais pour quoi ?",
+      "hashtags": [
+        "astucetelephone",
+        "iphone",
+        "android",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "astucesduquotidien",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "25-extensions-chrome",
+      "theme": "top5",
+      "cover": {
+        "title": "5 extensions Chrome gratuites qui changent [[ta façon de travailler]]",
+        "subtitle": "Surtout la 4e"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "OneTab",
+          "text": "Range tous tes onglets ouverts en une liste. Ton ordinateur respire."
+        },
+        {
+          "num": 2,
+          "title": "LanguageTool",
+          "text": "Corrige ton orthographe et ta grammaire en français, partout où tu écris."
+        },
+        {
+          "num": 3,
+          "title": "Dark Reader",
+          "text": "Met tous les sites en mode sombre. Tes yeux te remercient le soir."
+        },
+        {
+          "num": 4,
+          "title": "Bitwarden",
+          "text": "Remplit tes mots de passe tout seul, en toute sécurité."
+        },
+        {
+          "num": 5,
+          "title": "Google Traduction",
+          "text": "Traduit une page entière ou un mot en un clic."
+        }
+      ],
+      "end": {
+        "note": "Toutes ont une version gratuite. Installe seulement celles dont tu as besoin."
+      },
+      "caption": "Ton navigateur peut faire beaucoup plus que tu ne le crois 🧩\n\nOneTab, LanguageTool, Dark Reader, Bitwarden, Google Traduction : 5 extensions gratuites.\n\n📌 Enregistre et installe ta préférée.\n\n👇 Tu en utilises déjà une ?",
+      "hashtags": [
+        "chrome",
+        "extensionchrome",
+        "outilsgratuits",
+        "astuceinformatique",
+        "productivite",
+        "navigateur",
+        "sitesutiles",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "26-epuise-15h",
+      "theme": "methode",
+      "cover": {
+        "title": "Pourquoi tu es épuisé à 15 h (et ce n'est pas [[le manque de sommeil]])",
+        "subtitle": "Le vrai voleur d'énergie"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le coupable",
+          "text": "[[Passer d'une tâche à l'autre.]] Mail, dossier, message, réunion, mail…"
+        },
+        {
+          "num": 2,
+          "title": "Pourquoi ça fatigue",
+          "text": "À chaque changement, ton cerveau doit se remettre dans le bain. Ça use."
+        },
+        {
+          "num": 3,
+          "title": "La solution",
+          "text": "[[Regroupe les tâches qui se ressemblent]] : tous les mails d'un coup, tous les appels d'un coup."
+        },
+        {
+          "num": 4,
+          "title": "En pratique",
+          "text": "Mails à 9 h, 13 h et 16 h. Notifications coupées entre les deux."
+        }
+      ],
+      "end": {
+        "note": "Teste une seule journée, tu sentiras la différence."
+      },
+      "caption": "La fatigue de l'après-midi ne vient pas toujours de ta nuit 😮‍💨\n\nSauter sans arrêt d'une tâche à l'autre épuise. Regroupe les tâches similaires.\n\n📌 Enregistre et essaie demain.\n\n👇 Tu regardes tes mails combien de fois par jour ?",
+      "hashtags": [
+        "productivite",
+        "fatigue",
+        "concentration",
+        "organisation",
+        "methode",
+        "travail",
+        "bienetre",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "27-remplacement-texte",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Tape [[3 lettres]], ton téléphone écrit la phrase entière",
+        "subtitle": "Le raccourci que personne n'active"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Sur iPhone",
+          "text": "Réglages → Général → Clavier → [[Remplacement de texte]] → « + »."
+        },
+        {
+          "num": 2,
+          "title": "Sur Android (Gboard)",
+          "text": "Paramètres Gboard → Dictionnaire → [[Dictionnaire personnel]] → ajoute un mot et son raccourci."
+        },
+        {
+          "num": 3,
+          "title": "Exemples",
+          "text": "« @@ » → ton adresse mail. « adr » → ton adresse postale. « mrc » → « Merci, bonne journée ! »"
+        }
+      ],
+      "end": {
+        "note": "Fonctionne dans toutes les applis : messages, mails, formulaires."
+      },
+      "caption": "Taper ton adresse mail 10 fois par semaine, c'est fini ⌨️\n\nLe remplacement de texte transforme 3 lettres en phrase complète.\n\n📌 Enregistre et crée ton premier raccourci maintenant.\n\n👇 Quelle phrase tu tapes le plus souvent ?",
+      "hashtags": [
+        "astucetelephone",
+        "iphone",
+        "android",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "astucesduquotidien",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "28-google-keep",
+      "theme": "outil",
+      "cover": {
+        "title": "Tu notes tes idées sur [[5 applis différentes]] ?",
+        "subtitle": "Une seule appli gratuite suffit"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "L'appli : Google Keep",
+          "text": "Gratuite, sur téléphone, ordinateur et navigateur."
+        },
+        {
+          "num": 2,
+          "title": "Note en un geste",
+          "text": "Texte, liste, photo ou [[note vocale]] transcrite automatiquement."
+        },
+        {
+          "num": 3,
+          "title": "Partage une liste",
+          "text": "Courses, préparatifs, projet : tout le monde voit les mises à jour en direct."
+        },
+        {
+          "num": 4,
+          "title": "Ajoute un rappel",
+          "text": "Une date et une heure : la note te prévient au bon moment."
+        }
+      ],
+      "end": {
+        "note": "Astuce : épingle tes notes importantes pour qu'elles restent en haut."
+      },
+      "caption": "Des idées partout, et jamais là quand il faut 🗒️\n\nGoogle Keep (gratuit) : notes, listes partagées, notes vocales et rappels, synchronisés partout.\n\n📌 Enregistre et centralise tes notes cette semaine.\n\n👇 Tu notes tes idées où aujourd'hui ?",
+      "hashtags": [
+        "googlekeep",
+        "organisation",
+        "outilsgratuits",
+        "productivite",
+        "prisedenotes",
+        "gagnerdutemps",
+        "astucesduquotidien",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "29-test-30-secondes",
+      "theme": "methode",
+      "cover": {
+        "title": "Le test de [[30 secondes]] pour savoir si une tâche mérite ton temps",
+        "subtitle": "3 questions à te poser"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Ça me rapproche de mon objectif ?",
+          "text": "Si non, elle n'est probablement pas prioritaire."
+        },
+        {
+          "num": 2,
+          "title": "Que se passe-t-il si je ne la fais pas ?",
+          "text": "Si la réponse est « rien », [[supprime-la]]."
+        },
+        {
+          "num": 3,
+          "title": "Quelqu'un d'autre peut-il la faire ?",
+          "text": "Si oui, [[délègue-la]] ou demande de l'aide."
+        },
+        {
+          "num": 4,
+          "title": "Le résultat",
+          "text": "Moins de tâches inutiles, plus de temps pour ce qui compte vraiment."
+        }
+      ],
+      "end": {
+        "note": "Pose-toi ces 3 questions avant d'ajouter une tâche à ta liste."
+      },
+      "caption": "Être occupé et être productif, ce n'est pas pareil ⏳\n\n3 questions, 30 secondes, et tu sais si une tâche mérite ton temps.\n\n📌 Enregistre et utilise-le demain matin.\n\n👇 Quelle tâche inutile tu fais chaque semaine ?",
+      "hashtags": [
+        "productivite",
+        "priorites",
+        "gestiondutemps",
+        "organisation",
+        "methode",
+        "travail",
+        "developpementpersonnel",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "30-fenetres-windows",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Tu redimensionnes encore tes fenêtres [[à la souris]] ?",
+        "subtitle": "2 fenêtres côte à côte en 1 seconde"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Moitié gauche ou droite",
+          "keys": [
+            "Windows",
+            "←"
+          ],
+          "text": "La fenêtre se cale sur la moitié de l'écran."
+        },
+        {
+          "num": 2,
+          "title": "Plein écran",
+          "keys": [
+            "Windows",
+            "↑"
+          ],
+          "text": "La fenêtre s'agrandit, ou se réduit avec la flèche du bas."
+        },
+        {
+          "num": 3,
+          "title": "Choisis l'autre moitié",
+          "text": "Windows te propose les autres fenêtres : [[clique pour remplir]] l'autre côté."
+        }
+      ],
+      "end": {
+        "note": "Parfait pour comparer deux documents ou copier d'un fichier à l'autre."
+      },
+      "caption": "Deux documents côte à côte, sans jamais toucher les bords des fenêtres 🪟\n\nWindows + flèche gauche ou droite : la fenêtre se cale sur la moitié de l'écran.\n\n📌 Enregistre et teste tout de suite.\n\n👇 Tu travailles sur un ou deux écrans ?",
+      "hashtags": [
+        "astucewindows",
+        "raccourcisclavier",
+        "astuceinformatique",
+        "productivite",
+        "bureautique",
+        "windows11",
+        "gagnerdutemps",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "31-photopea",
+      "theme": "outil",
+      "cover": {
+        "title": "Tu paies Photoshop ? Il existe une version [[gratuite]] dans ton navigateur",
+        "subtitle": "Elle ouvre même les fichiers PSD"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le site : Photopea.com",
+          "text": "Gratuit, sans inscription, sans rien installer."
+        },
+        {
+          "num": 2,
+          "title": "Une interface familière",
+          "text": "Calques, sélection, retouche : [[comme Photoshop]]."
+        },
+        {
+          "num": 3,
+          "title": "Ouvre tous les formats",
+          "text": "PSD, JPEG, PNG, et même des fichiers d'autres logiciels."
+        },
+        {
+          "num": 4,
+          "title": "Exporte",
+          "text": "En JPEG ou PNG, pour le web, un mail ou l'impression."
+        }
+      ],
+      "end": {
+        "note": "Version gratuite avec publicités. Largement suffisant pour des retouches."
+      },
+      "caption": "Un logiciel de retouche complet, gratuit, dans ton navigateur 🎨\n\nPhotopea ouvre tes PSD et propose calques, sélections et retouches.\n\n📌 Enregistre pour ta prochaine retouche.\n\n👇 Tu retouches tes images avec quoi ?",
+      "hashtags": [
+        "outilsgratuits",
+        "photoshop",
+        "retouchephoto",
+        "graphisme",
+        "sitesutiles",
+        "astuceinformatique",
+        "productivite",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "32-sites-gratuits-top7",
+      "theme": "top5",
+      "cover": {
+        "title": "7 sites gratuits tellement utiles qu'ils [[devraient être payants]]",
+        "subtitle": "Le 3e retrouve une page supprimée"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Unsplash",
+          "text": "Des photos de qualité, gratuites, pour tes présentations."
+        },
+        {
+          "num": 2,
+          "title": "Canva",
+          "text": "Des visuels pros à partir de modèles, sans savoir dessiner."
+        },
+        {
+          "num": 3,
+          "title": "Wayback Machine",
+          "text": "Sur archive.org : retrouve [[l'ancienne version]] d'une page web."
+        },
+        {
+          "num": 4,
+          "title": "Coolors.co",
+          "text": "Trouve une palette de couleurs harmonieuse en un clic."
+        },
+        {
+          "num": 5,
+          "title": "CloudConvert",
+          "text": "Convertit presque tous les formats de fichiers."
+        },
+        {
+          "num": 6,
+          "title": "Wolfram Alpha",
+          "text": "Calculs, conversions et maths expliqués étape par étape."
+        },
+        {
+          "num": 7,
+          "title": "Pixabay",
+          "text": "Images, vidéos et musiques libres de droits."
+        }
+      ],
+      "end": {
+        "note": "Tous ont une version gratuite, sans carte bancaire."
+      },
+      "caption": "7 sites gratuits que tout le monde devrait connaître 💎\n\nUnsplash, Canva, Wayback Machine, Coolors, CloudConvert, Wolfram Alpha, Pixabay.\n\n📌 Enregistre et partage à quelqu'un qui en a besoin.\n\n👇 Lequel tu ne connaissais pas ?",
+      "hashtags": [
+        "sitesutiles",
+        "outilsgratuits",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "internet",
+        "numerique",
+        "focushacks"
+      ],
+      "label": "Le top 7"
+    },
+    {
+      "id": "33-3-dossiers",
+      "theme": "methode",
+      "cover": {
+        "title": "La méthode des [[3 dossiers]] pour ne plus jamais chercher un fichier",
+        "subtitle": "Fini les « Téléchargements » qui débordent"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Dossier 1 : À traiter",
+          "text": "Tout ce qui arrive atterrit ici. Tu le vides [[une fois par semaine]]."
+        },
+        {
+          "num": 2,
+          "title": "Dossier 2 : En cours",
+          "text": "Un sous-dossier par projet actif. Pas plus."
+        },
+        {
+          "num": 3,
+          "title": "Dossier 3 : Archives",
+          "text": "Les projets terminés, classés par année."
+        },
+        {
+          "num": 4,
+          "title": "Bonus : nomme bien tes fichiers",
+          "text": "Commence par la date : [[2026-12-15_facture-client]]. Ils se trient tout seuls."
+        }
+      ],
+      "end": {
+        "note": "Ça marche aussi pour Google Drive, OneDrive et Dropbox."
+      },
+      "caption": "Le temps perdu à chercher un fichier, c'est du temps qu'on ne récupère jamais 📁\n\n3 dossiers (À traiter, En cours, Archives) et des noms qui commencent par la date.\n\n📌 Enregistre et range ton bureau ce week-end.\n\n👇 Ton dossier Téléchargements contient combien de fichiers ?",
+      "hashtags": [
+        "organisation",
+        "rangement",
+        "productivite",
+        "astuceinformatique",
+        "bureautique",
+        "methode",
+        "gagnerdutemps",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "34-raccourcis-navigateur",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Tu passes ta journée sur Chrome ? Ces [[3 touches]] vont te faire gagner du temps",
+        "subtitle": "Fini la souris pour changer d'onglet"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Aller à la barre d'adresse",
+          "keys": [
+            "Ctrl",
+            "L"
+          ],
+          "text": "Tape directement ta recherche."
+        },
+        {
+          "num": 2,
+          "title": "Onglet suivant",
+          "keys": [
+            "Ctrl",
+            "Tab"
+          ],
+          "text": "Ajoute Maj pour revenir à l'onglet précédent."
+        },
+        {
+          "num": 3,
+          "title": "Aller à l'onglet n°1 à 8",
+          "keys": [
+            "Ctrl",
+            "1"
+          ],
+          "text": "Ctrl + 9 t'emmène au dernier onglet."
+        }
+      ],
+      "end": {
+        "note": "Fonctionne sur Chrome, Edge et Firefox. Sur Mac : Cmd au lieu de Ctrl."
+      },
+      "caption": "Moins de souris, plus de vitesse 🖱️\n\nCtrl + L, Ctrl + Tab, Ctrl + chiffre : 3 raccourcis pour naviguer entre tes onglets.\n\n📌 Enregistre et teste-les maintenant.\n\n👇 Tu as combien d'onglets ouverts là, tout de suite ?",
+      "hashtags": [
+        "raccourcisclavier",
+        "chrome",
+        "astuceinformatique",
+        "navigateur",
+        "productivite",
+        "gagnerdutemps",
+        "bureautique",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "35-resume-youtube",
+      "theme": "outil",
+      "cover": {
+        "title": "Une vidéo YouTube de 45 minutes ? Garde [[l'essentiel en 30 secondes]]",
+        "subtitle": "Avec une IA gratuite"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Copie le lien de la vidéo",
+          "text": "Bouton « Partager » sous la vidéo, puis « Copier »."
+        },
+        {
+          "num": 2,
+          "title": "Ouvre Gemini (gratuit)",
+          "text": "gemini.google.com, avec ton compte Google."
+        },
+        {
+          "num": 3,
+          "title": "Demande un résumé",
+          "text": "« Résume cette vidéo en 5 points clés : [lien] »"
+        },
+        {
+          "num": 4,
+          "title": "Pose tes questions",
+          "text": "« Que dit-il sur [sujet] ? » Il cherche [[dans la vidéo]] pour toi."
+        }
+      ],
+      "end": {
+        "note": "Pour les vidéos qui ont des sous-titres. Vérifie les points importants."
+      },
+      "caption": "Toutes les vidéos ne méritent pas 45 minutes de ton temps ▶️\n\nColle le lien dans Gemini (gratuit) et demande un résumé en 5 points.\n\n📌 Enregistre pour ta prochaine formation en vidéo.\n\n👇 Quelle vidéo tu aimerais résumer ?",
+      "hashtags": [
+        "intelligenceartificielle",
+        "youtube",
+        "gemini",
+        "ia",
+        "productivite",
+        "gagnerdutemps",
+        "apprendre",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "36-gmail-raccourcis-top5",
+      "theme": "top5",
+      "cover": {
+        "title": "5 raccourcis Gmail que [[les pros utilisent]] sans réfléchir",
+        "subtitle": "Ta boîte mail, 2 fois plus vite"
+      },
+      "slides": [
+        {
+          "num": 0,
+          "title": "À activer une seule fois",
+          "text": "Paramètres → Voir tous les paramètres → [[Raccourcis clavier activés]] → Enregistrer."
+        },
+        {
+          "num": 1,
+          "title": "Nouveau message",
+          "keys": [
+            "C"
+          ],
+          "text": ""
+        },
+        {
+          "num": 2,
+          "title": "Répondre",
+          "keys": [
+            "R"
+          ],
+          "text": ""
+        },
+        {
+          "num": 3,
+          "title": "Archiver",
+          "keys": [
+            "E"
+          ],
+          "text": "Le mail disparaît de ta boîte, sans être supprimé."
+        },
+        {
+          "num": 4,
+          "title": "Rechercher",
+          "keys": [
+            "/"
+          ],
+          "text": ""
+        },
+        {
+          "num": 5,
+          "title": "Envoyer",
+          "keys": [
+            "Ctrl",
+            "Entrée"
+          ],
+          "text": "Fonctionne même sans activer les raccourcis."
+        }
+      ],
+      "end": {
+        "note": "Appuie sur « ? » dans Gmail pour voir tous les raccourcis."
+      },
+      "caption": "Ta boîte mail, sans toucher la souris 📬\n\nC pour écrire, R pour répondre, E pour archiver, / pour chercher, Ctrl + Entrée pour envoyer.\n\n📌 Enregistre et active les raccourcis aujourd'hui.\n\n👇 Tu reçois combien de mails par jour ?",
+      "hashtags": [
+        "gmail",
+        "raccourcisclavier",
+        "mail",
+        "productivite",
+        "astuceinformatique",
+        "gagnerdutemps",
+        "bureautique",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "37-methode-4d",
+      "theme": "methode",
+      "cover": {
+        "title": "Ta boîte mail déborde ? Applique [[la méthode des 4 D]]",
+        "subtitle": "Chaque mail ne passe qu'une fois"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Débarrasse-toi",
+          "text": "Pub, info inutile : [[supprime ou archive]] sans hésiter."
+        },
+        {
+          "num": 2,
+          "title": "Délègue",
+          "text": "Quelqu'un est mieux placé ? Transfère-le."
+        },
+        {
+          "num": 3,
+          "title": "Dépêche-toi",
+          "text": "Ça prend moins de 2 minutes ? [[Réponds tout de suite.]]"
+        },
+        {
+          "num": 4,
+          "title": "Diffère",
+          "text": "Plus long ? Planifie un moment dans ton agenda, et archive le mail."
+        }
+      ],
+      "end": {
+        "note": "L'objectif : ne jamais relire deux fois le même mail."
+      },
+      "caption": "Relire 5 fois le même mail sans le traiter, c'est du temps perdu 📥\n\nLa méthode des 4 D : débarrasse-toi, délègue, dépêche-toi, diffère.\n\n📌 Enregistre et applique-la à tes 20 derniers mails.\n\n👇 Combien de mails non lus dans ta boîte ?",
+      "hashtags": [
+        "mail",
+        "organisation",
+        "productivite",
+        "methode",
+        "gestiondutemps",
+        "travail",
+        "inboxzero",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "38-verrouiller-pc",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Tu quittes ton bureau sans [[verrouiller ton PC]] ?",
+        "subtitle": "1 seconde pour protéger ton travail"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Sur Windows",
+          "keys": [
+            "Windows",
+            "L"
+          ],
+          "text": "L'écran se verrouille instantanément."
+        },
+        {
+          "num": 2,
+          "title": "Sur Mac",
+          "keys": [
+            "Ctrl",
+            "Cmd",
+            "Q"
+          ],
+          "text": ""
+        },
+        {
+          "num": 3,
+          "title": "Pourquoi c'est important",
+          "text": "Mails, dossiers, messages : tout reste [[à l'abri]] pendant ta pause café."
+        }
+      ],
+      "end": {
+        "note": "Prends le réflexe : tu te lèves, tu verrouilles."
+      },
+      "caption": "Un PC ouvert dans un open space, c'est une porte ouverte 🔒\n\nWindows + L (ou Ctrl + Cmd + Q sur Mac) : verrouillé en une seconde.\n\n📌 Enregistre et prends le réflexe dès aujourd'hui.\n\n👇 Tu as déjà eu une mauvaise surprise en revenant à ton poste ?",
+      "hashtags": [
+        "raccourcisclavier",
+        "astucewindows",
+        "cybersecurite",
+        "astuceinformatique",
+        "bureautique",
+        "securite",
+        "travail",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "39-canva",
+      "theme": "outil",
+      "cover": {
+        "title": "Fais un visuel pro en [[5 minutes]], sans savoir dessiner",
+        "subtitle": "Gratuit, sur ordinateur et téléphone"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Va sur Canva.com",
+          "text": "Crée un compte gratuit avec ton adresse mail."
+        },
+        {
+          "num": 2,
+          "title": "Choisis un modèle",
+          "text": "Présentation, affiche, CV, post : [[des milliers de modèles]] gratuits."
+        },
+        {
+          "num": 3,
+          "title": "Remplace les textes",
+          "text": "Clique sur un texte, écris le tien. Change les couleurs en un clic."
+        },
+        {
+          "num": 4,
+          "title": "Télécharge",
+          "text": "En PDF, PNG ou JPG, prêt à imprimer ou à envoyer."
+        }
+      ],
+      "end": {
+        "note": "Le filtre « Gratuit » affiche uniquement les éléments sans abonnement."
+      },
+      "caption": "Plus besoin d'être graphiste pour avoir de beaux documents ✨\n\nCanva (version gratuite) : un modèle, tes textes, et c'est prêt.\n\n📌 Enregistre pour ta prochaine présentation.\n\n👇 Tu créerais quoi en premier ?",
+      "hashtags": [
+        "canva",
+        "outilsgratuits",
+        "graphisme",
+        "presentation",
+        "productivite",
+        "design",
+        "astuceinformatique",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "40-telephone-top5",
+      "theme": "top5",
+      "cover": {
+        "title": "5 réglages de ton téléphone pour arrêter de [[perdre ton temps]]",
+        "subtitle": "Le 4e est le plus radical"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Mode Concentration / Ne pas déranger",
+          "text": "Programme-le pendant tes heures de travail."
+        },
+        {
+          "num": 2,
+          "title": "Limites d'applis",
+          "text": "Temps d'écran (iPhone) ou Bien-être numérique (Android) : [[fixe un plafond]] aux réseaux."
+        },
+        {
+          "num": 3,
+          "title": "Notifications au minimum",
+          "text": "Garde seulement les personnes et les applis vraiment importantes."
+        },
+        {
+          "num": 4,
+          "title": "Écran en noir et blanc",
+          "text": "Dans les réglages d'accessibilité : ton téléphone devient [[beaucoup moins attirant]]."
+        },
+        {
+          "num": 5,
+          "title": "Range les applis distrayantes",
+          "text": "Sors-les de ton écran d'accueil, dans un dossier."
+        }
+      ],
+      "end": {
+        "note": "Tous ces réglages sont gratuits et déjà dans ton téléphone."
+      },
+      "caption": "Ton téléphone est conçu pour capter ton attention. Reprends la main 📵\n\n5 réglages déjà présents dans ton téléphone pour être moins distrait.\n\n📌 Enregistre et active-en au moins un aujourd'hui.\n\n👇 Tu passes combien de temps par jour sur ton téléphone ?",
+      "hashtags": [
+        "productivite",
+        "concentration",
+        "smartphone",
+        "detoxdigitale",
+        "bienetre",
+        "astucetelephone",
+        "gestiondutemps",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "41-reunions-courtes",
+      "theme": "methode",
+      "cover": {
+        "title": "Tes réunions durent 1 h [[pour rien]] ?",
+        "subtitle": "4 règles pour les diviser par deux"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Un objectif écrit",
+          "text": "Dans l'invitation : [[« À la fin, on aura décidé… »]]"
+        },
+        {
+          "num": 2,
+          "title": "Un ordre du jour",
+          "text": "3 points maximum, avec un temps pour chacun."
+        },
+        {
+          "num": 3,
+          "title": "30 minutes par défaut",
+          "text": "Pas 1 heure. Le travail prend le temps qu'on lui donne."
+        },
+        {
+          "num": 4,
+          "title": "Les décisions notées",
+          "text": "Qui fait quoi, pour quand. Envoyé à tous dans l'heure."
+        }
+      ],
+      "end": {
+        "note": "Pas d'objectif ? Peut-être qu'un mail suffit."
+      },
+      "caption": "Une réunion sans objectif, c'est une heure de travail en moins pour chaque participant ⏰\n\nObjectif écrit, ordre du jour, 30 minutes, décisions notées.\n\n📌 Enregistre et partage à ton équipe.\n\n👇 Ta réunion la plus inutile, elle durait combien de temps ?",
+      "hashtags": [
+        "reunion",
+        "productivite",
+        "management",
+        "travail",
+        "organisation",
+        "gestiondutemps",
+        "teletravail",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "42-gestionnaire-taches",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Ton PC rame ou une appli [[est bloquée]] ?",
+        "subtitle": "Pas besoin de redémarrer"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Ouvre le gestionnaire des tâches",
+          "keys": [
+            "Ctrl",
+            "Maj",
+            "Échap"
+          ],
+          "text": "Directement, sans passer par Ctrl + Alt + Suppr."
+        },
+        {
+          "num": 2,
+          "title": "Trouve le coupable",
+          "text": "Clique sur « Mémoire » ou « Processeur » pour voir [[ce qui consomme le plus]]."
+        },
+        {
+          "num": 3,
+          "title": "Ferme l'appli bloquée",
+          "text": "Clic droit → « Fin de tâche ». Attention : le travail non enregistré est perdu."
+        }
+      ],
+      "end": {
+        "note": "Sur Mac : Cmd + Option + Échap pour forcer à quitter une appli."
+      },
+      "caption": "L'appli qui ne répond plus, au pire moment 😤\n\nCtrl + Maj + Échap ouvre le gestionnaire des tâches et te montre ce qui ralentit ton PC.\n\n📌 Enregistre pour le jour où ça arrive.\n\n👇 C'est quoi l'appli qui plante le plus chez toi ?",
+      "hashtags": [
+        "astucewindows",
+        "raccourcisclavier",
+        "astuceinformatique",
+        "windows11",
+        "pc",
+        "bureautique",
+        "depannage",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "43-deepl",
+      "theme": "outil",
+      "cover": {
+        "title": "Tes mails traduits [[sonnent faux]] ?",
+        "subtitle": "Teste ça avant ton prochain mail en anglais"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le site : DeepL.com",
+          "text": "Version gratuite, sans compte pour les textes courts."
+        },
+        {
+          "num": 2,
+          "title": "Colle ton texte",
+          "text": "La traduction est [[plus naturelle]] et garde le ton de ton message."
+        },
+        {
+          "num": 3,
+          "title": "Clique sur un mot",
+          "text": "Il te propose des alternatives pour ajuster la phrase."
+        },
+        {
+          "num": 4,
+          "title": "Choisis le ton",
+          "text": "Formel ou informel, selon la langue et la version."
+        }
+      ],
+      "end": {
+        "note": "Relis toujours avant d'envoyer, surtout pour un mail important."
+      },
+      "caption": "Un mail en anglais qui sonne « traduit », ça se remarque 🌍\n\nDeepL (gratuit) propose des traductions plus naturelles et des alternatives pour chaque mot.\n\n📌 Enregistre pour ton prochain mail en langue étrangère.\n\n👇 Tu écris souvent en anglais au travail ?",
+      "hashtags": [
+        "traduction",
+        "deepl",
+        "anglais",
+        "outilsgratuits",
+        "mail",
+        "productivite",
+        "sitesutiles",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "44-google-recherche-top5",
+      "theme": "top5",
+      "cover": {
+        "title": "5 astuces de recherche Google que [[personne ne t'a apprises]]",
+        "subtitle": "Trouve en 1 recherche ce qui en prenait 10"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Expression exacte",
+          "text": "Mets-la entre guillemets : [[\"rapport annuel 2025\"]]"
+        },
+        {
+          "num": 2,
+          "title": "Exclure un mot",
+          "text": "Avec un tiret : jaguar -voiture"
+        },
+        {
+          "num": 3,
+          "title": "Un seul site",
+          "text": "site:service-public.fr congés"
+        },
+        {
+          "num": 4,
+          "title": "Un type de fichier",
+          "text": "filetype:pdf modèle de facture"
+        },
+        {
+          "num": 5,
+          "title": "Avant une date",
+          "text": "Ajoute before:2020 pour les résultats plus anciens."
+        }
+      ],
+      "end": {
+        "note": "Tu peux combiner plusieurs astuces dans la même recherche."
+      },
+      "caption": "Google est bien plus puissant quand on sait lui parler 🔎\n\nGuillemets, tiret, site:, filetype:, before: : 5 opérateurs pour trouver plus vite.\n\n📌 Enregistre et teste-les sur ta prochaine recherche.\n\n👇 Tu connaissais lequel ?",
+      "hashtags": [
+        "google",
+        "recherche",
+        "astuceinformatique",
+        "productivite",
+        "gagnerdutemps",
+        "internet",
+        "astucesduquotidien",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "45-bilan-vendredi",
+      "theme": "methode",
+      "cover": {
+        "title": "Les [[5 minutes du vendredi]] qui rendent ton lundi facile",
+        "subtitle": "Avant de fermer ton ordinateur"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Qu'est-ce qui a marché ?",
+          "text": "Note 1 ou 2 victoires de la semaine. Même petites."
+        },
+        {
+          "num": 2,
+          "title": "Qu'est-ce qui a coincé ?",
+          "text": "Et ce que tu changes la semaine prochaine."
+        },
+        {
+          "num": 3,
+          "title": "Les 3 priorités de lundi",
+          "text": "Écris-les maintenant : lundi matin, tu sais [[exactement par quoi commencer]]."
+        },
+        {
+          "num": 4,
+          "title": "Range ton bureau",
+          "text": "Ferme les onglets, vide le bureau. Tu pars l'esprit léger."
+        }
+      ],
+      "end": {
+        "note": "5 minutes le vendredi, c'est 30 minutes gagnées le lundi."
+      },
+      "caption": "Le lundi difficile commence souvent le vendredi soir 📆\n\n5 minutes : ce qui a marché, ce qui a coincé, les 3 priorités de lundi.\n\n📌 Enregistre et fais-le ce vendredi.\n\n👇 Ton lundi matin, c'est plutôt chaos ou organisé ?",
+      "hashtags": [
+        "productivite",
+        "organisation",
+        "methode",
+        "travail",
+        "bilan",
+        "gestiondutemps",
+        "motivation",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "46-windows-pros",
+      "theme": "raccourci",
+      "cover": {
+        "title": "3 touches que les pros de Windows utilisent [[sans réfléchir]]",
+        "subtitle": "Le 3e va te servir tous les jours"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Ouvrir l'explorateur",
+          "keys": [
+            "Windows",
+            "E"
+          ],
+          "text": "Tes fichiers, directement."
+        },
+        {
+          "num": 2,
+          "title": "Passer d'une fenêtre à l'autre",
+          "keys": [
+            "Alt",
+            "Tab"
+          ],
+          "text": "Garde Alt enfoncé et appuie plusieurs fois sur Tab."
+        },
+        {
+          "num": 3,
+          "title": "Renommer un fichier",
+          "keys": [
+            "F2"
+          ],
+          "text": "Sélectionne-le et appuie sur F2. [[Plus besoin du clic droit.]]"
+        }
+      ],
+      "end": {
+        "note": "Sur certains ordinateurs portables, F2 se fait avec Fn + F2."
+      },
+      "caption": "Les petits gestes qui font gagner du temps toute la journée ⚡\n\nWindows + E, Alt + Tab, F2 : les raccourcis de base des pros.\n\n📌 Enregistre et utilise-les dès aujourd'hui.\n\n👇 Lequel tu utilises déjà ?",
+      "hashtags": [
+        "astucewindows",
+        "raccourcisclavier",
+        "astuceinformatique",
+        "windows11",
+        "bureautique",
+        "productivite",
+        "gagnerdutemps",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "47-perplexity",
+      "theme": "outil",
+      "cover": {
+        "title": "Le moteur de recherche IA gratuit qui [[cite ses sources]]",
+        "subtitle": "Pratique pour vérifier une info"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Le site : Perplexity.ai",
+          "text": "Version gratuite, sur navigateur et téléphone."
+        },
+        {
+          "num": 2,
+          "title": "Pose une vraie question",
+          "text": "« Quelles sont les règles des congés payés en France ? »"
+        },
+        {
+          "num": 3,
+          "title": "Une réponse + les liens",
+          "text": "Chaque information est [[reliée à sa source]] : tu peux vérifier en un clic."
+        },
+        {
+          "num": 4,
+          "title": "Continue la conversation",
+          "text": "Pose une question de suivi sans tout réexpliquer."
+        }
+      ],
+      "end": {
+        "note": "Clique toujours sur les sources pour les sujets importants."
+      },
+      "caption": "Une réponse claire ET les sources pour vérifier 🔗\n\nPerplexity (gratuit) répond à tes questions en citant les sites utilisés.\n\n📌 Enregistre pour ta prochaine recherche.\n\n👇 Tu vérifies tes sources quand tu utilises l'IA ?",
+      "hashtags": [
+        "intelligenceartificielle",
+        "perplexity",
+        "ia",
+        "recherche",
+        "outilsgratuits",
+        "productivite",
+        "sitesutiles",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "48-etudiants-top5",
+      "theme": "top5",
+      "cover": {
+        "title": "5 outils gratuits qu'on aurait dû te donner [[dès ta 1re année]]",
+        "subtitle": "Étudiants, enregistrez ça"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "NotebookLM",
+          "text": "Pose des questions à tes cours et révise avec des résumés."
+        },
+        {
+          "num": 2,
+          "title": "Anki",
+          "text": "Des fiches de révision qui reviennent [[au bon moment]] pour mémoriser."
+        },
+        {
+          "num": 3,
+          "title": "Zotero",
+          "text": "Crée ta bibliographie automatiquement, dans le bon format."
+        },
+        {
+          "num": 4,
+          "title": "Google Scholar",
+          "text": "Trouve des articles et des études fiables."
+        },
+        {
+          "num": 5,
+          "title": "Excalidraw",
+          "text": "Fais des schémas clairs pour tes fiches et exposés."
+        }
+      ],
+      "end": {
+        "note": "Tous gratuits. Zotero et Anki sont des logiciels libres."
+      },
+      "caption": "Les outils qui auraient changé tes années d'études 🎓\n\nNotebookLM, Anki, Zotero, Google Scholar, Excalidraw : tous gratuits.\n\n📌 Enregistre et envoie-le à un étudiant.\n\n👇 Tu es étudiant ou tu travailles ?",
+      "hashtags": [
+        "etudiant",
+        "etudes",
+        "revisions",
+        "outilsgratuits",
+        "universite",
+        "productivite",
+        "organisation",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "49-reset-dimanche",
+      "theme": "methode",
+      "cover": {
+        "title": "Ce que font les gens organisés [[le dimanche soir]]",
+        "subtitle": "20 minutes pour une semaine sereine"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Vide ta tête",
+          "text": "Note tout ce qui te trotte dans la tête sur une feuille ou dans une appli."
+        },
+        {
+          "num": 2,
+          "title": "Regarde ton agenda",
+          "text": "Rendez-vous, échéances, imprévus possibles : [[pas de surprise lundi]]."
+        },
+        {
+          "num": 3,
+          "title": "Choisis 3 priorités",
+          "text": "Ce qui ferait de ta semaine une réussite."
+        },
+        {
+          "num": 4,
+          "title": "Prépare le lundi matin",
+          "text": "Sac, tenue, première tâche : tout est prêt."
+        }
+      ],
+      "end": {
+        "note": "Et après, coupe vraiment. Le dimanche soir reste à toi."
+      },
+      "caption": "Le stress du dimanche soir vient souvent du flou sur la semaine 🌙\n\n20 minutes : vider sa tête, regarder l'agenda, 3 priorités, préparer lundi.\n\n📌 Enregistre et teste ce dimanche.\n\n👇 Tu as le « blues du dimanche soir » toi aussi ?",
+      "hashtags": [
+        "organisation",
+        "productivite",
+        "routine",
+        "dimanche",
+        "methode",
+        "bienetre",
+        "gestiondutemps",
+        "focushacks"
+      ]
+    },
+    {
+      "id": "50-ctrl-maj-n",
+      "theme": "raccourci",
+      "cover": {
+        "title": "Le raccourci qui fait [[2 choses différentes]] selon où tu es",
+        "subtitle": "Ctrl + Maj + N"
+      },
+      "slides": [
+        {
+          "num": 1,
+          "title": "Dans l'explorateur Windows",
+          "keys": [
+            "Ctrl",
+            "Maj",
+            "N"
+          ],
+          "text": "Crée un nouveau dossier instantanément."
+        },
+        {
+          "num": 2,
+          "title": "Dans Chrome ou Edge",
+          "text": "Ouvre une [[fenêtre de navigation privée]]."
+        },
+        {
+          "num": 3,
+          "title": "Pourquoi c'est pratique",
+          "text": "Plus de clic droit → Nouveau → Dossier. Et une fenêtre privée pour tester un site sans tes comptes connectés."
+        }
+      ],
+      "end": {
+        "note": "Dans Firefox, la navigation privée se fait avec Ctrl + Maj + P."
+      },
+      "caption": "Un raccourci, deux super-pouvoirs ⌨️\n\nCtrl + Maj + N : nouveau dossier dans l'explorateur, fenêtre privée dans Chrome.\n\n📌 Enregistre et teste les deux.\n\n👇 Tu connaissais au moins l'un des deux ?",
+      "hashtags": [
+        "raccourcisclavier",
+        "astucewindows",
+        "astuceinformatique",
+        "chrome",
+        "bureautique",
+        "productivite",
+        "gagnerdutemps",
+        "focushacks"
+      ]
+    }
+  ]
+}

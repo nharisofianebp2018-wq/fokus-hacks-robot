@@ -1,0 +1,63 @@
+name: Publier
+
+on:
+  schedule:
+    # Carrousel : tous les jours à 11 h 30 UTC (12 h 30 à Paris en hiver, 13 h 30 en été).
+    - cron: "30 11 * * *"
+    # Reel : tous les jours à 17 h 30 UTC (18 h 30 à Paris en hiver, 19 h 30 en été).
+    - cron: "30 17 * * *"
+    # Le robot décide lui-même s'il publie ce jour-là (variable RYTHME, "auto" par défaut :
+    # 1 par jour jusqu'au 31 janvier 2027 (variable FIN_QUOTIDIEN), puis lundi, mercredi, vendredi et dimanche).
+  workflow_dispatch:
+    inputs:
+      type:
+        description: "Quoi publier"
+        type: choice
+        options: [carrousel, reel]
+        default: carrousel
+      nombre:
+        description: "Nombre de publications (mettre 3 le jour du lancement)"
+        default: "1"
+        required: true
+      test:
+        description: "Mode test : tout vérifier sans rien publier"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    # Les publications automatiques ne partent que si la variable ROBOT_ACTIF vaut "oui".
+    if: github.event_name == 'workflow_dispatch' || vars.ROBOT_ACTIF == 'oui'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publier sur Instagram
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          KIND: ${{ github.event.inputs.type || (github.event.schedule == '30 17 * * *' && 'reel' || 'carrousel') }}
+          COUNT: ${{ github.event.inputs.nombre || '1' }}
+          DRY_RUN: ${{ github.event.inputs.test || 'false' }}
+          SCHEDULED: ${{ github.event_name == 'schedule' }}
+          RYTHME: ${{ vars.RYTHME || 'auto' }}
+          FIN_QUOTIDIEN: ${{ vars.FIN_QUOTIDIEN || '2027-01-31' }}
+          REELS: ${{ vars.REELS || 'oui' }}
+        run: |
+          if [ "$KIND" = "reel" ] && [ "$REELS" = "non" ] && [ "$SCHEDULED" = "true" ]; then echo "Reels désactivés (variable REELS)."; exit 0; fi
+          node scripts/publish.mjs
+      - name: Mémoriser les publications
+        if: always()
+        run: |
+          git config user.name "focus-hacks-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || (git commit -m "Publication" && git pull --rebase && git push)
