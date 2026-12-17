@@ -95,7 +95,7 @@ const keys = (k) => !k?.length ? '' :
 function frame(post, inner, cls, i, total, bottomExtra = '') {
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>
 <div class="slide ${cls}">
-  <div class="top"><span class="pill">${esc(post.label || THEMES[post.theme] || '')}</span><span class="brand">${BOLT}FOCUS HACKS</span></div>
+  <div class="top"><span class="pill">${esc(post.label || THEMES[post.theme] || '')}</span><span class="brand">${BOLT}FOKUS HACKS</span></div>
   <div class="main" id="main">${inner}</div>
   ${bottomExtra}
   <div class="bottom"><span>@fokus_hacks</span><span>${i} / ${total}</span></div>
