@@ -28,7 +28,9 @@ const COUNT = Math.max(1, parseInt(process.env.COUNT || '1', 10));
 const DRY = process.env.DRY_RUN === 'true';
 const RYTHME = process.env.RYTHME || 'auto';
 const VERSION = process.env.IG_API_VERSION || 'v23.0';
-const API = process.env.IG_API_BASE || `https://graph.instagram.com/${VERSION}`; // IG_API_BASE : uniquement pour les tests
+// Jeton « Instagram Login » (commence par IG) → graph.instagram.com ; jeton « Unified login » / utilisateur système (EA…) → graph.facebook.com
+const FB = !!TOKEN && !TOKEN.startsWith('IG');
+const API = process.env.IG_API_BASE || `https://graph.${FB ? 'facebook' : 'instagram'}.com/${VERSION}`; // IG_API_BASE : uniquement pour les tests
 const [owner = '', repo = ''] = (process.env.GITHUB_REPOSITORY || '').split('/');
 const BASE = (process.env.MEDIA_BASE_URL || `https://${owner.toLowerCase()}.github.io/${repo}/output`).replace(/\/$/, '');
 const NOW = process.env.FAKE_NOW ? new Date(process.env.FAKE_NOW) : new Date(); // FAKE_NOW : uniquement pour les tests
@@ -98,8 +100,19 @@ if (!queue.length) {
 }
 if (!TOKEN) fail('Le secret IG_ACCESS_TOKEN est manquant (Settings → Secrets and variables → Actions).');
 
-const me = await api('GET', 'me', { fields: 'user_id,username' }).catch((e) =>
-  fail(`Connexion à Instagram impossible. Le jeton est peut-être expiré ou incorrect.\n   ${e.message}`));
+const connexion = (e) => fail(`Connexion à Instagram impossible. Le jeton est peut-être expiré ou incorrect.\n   ${e.message}`);
+let me;
+if (!FB) me = await api('GET', 'me', { fields: 'user_id,username' }).catch(connexion);
+else {
+  let id = process.env.IG_USER_ID || '17841459461160677'; // compte @fokus_hacks
+  if (!id) {
+    const pages = await api('GET', 'me/accounts', { fields: 'instagram_business_account' }).catch(() => ({ data: [] }));
+    id = (pages.data || []).map((p) => p.instagram_business_account?.id).find(Boolean);
+  }
+  if (!id) fail("Identifiant du compte Instagram introuvable. Ajoutez la variable IG_USER_ID (Settings → Secrets and variables → Actions → Variables).");
+  const info = await api('GET', id, { fields: 'username' }).catch(connexion);
+  me = { user_id: id, username: info.username };
+}
 console.log(`Connecté au compte Instagram @${me.username}.`);
 
 for (const post of queue.slice(0, COUNT)) {
