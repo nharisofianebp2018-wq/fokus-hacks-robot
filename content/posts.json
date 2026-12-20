@@ -58,9 +58,9 @@
         }
       ],
       "end": {
-        "note": "Sur Mac : Cmd + Maj + T pour l'onglet, Cmd + Maj + 4 pour la capture."
+        "note": "Sur Mac : Cmd + Maj + T (onglet), Cmd + Maj + 4 (capture), Option + Effacer (mot), Cmd + F3 (bureau). Le n°2 n'existe pas sur Mac."
       },
-      "caption": "5 raccourcis qui font gagner quelques secondes… des dizaines de fois par jour ⏱️\n\nLe n°2 (Windows + V) est celui que presque personne ne connaît, et pourtant tout le monde copie-colle.\n\n📌 Enregistre ce post et teste-les aujourd'hui.\n\n👇 Tu en connaissais combien sur les 5 ?",
+      "caption": "5 raccourcis qui font gagner quelques secondes… des dizaines de fois par jour ⏱️\n\nLe n°2 (Windows + V) est celui que presque personne ne connaît, et pourtant tout le monde copie-colle.\n\n🍎 Sur Mac : les équivalents sont sur la dernière image.\n\n📌 Enregistre ce post et teste-les aujourd'hui.\n\n👇 Tu en connaissais combien sur les 5 ?",
       "hashtags": [
         "raccourcisclavier",
         "astuceinformatique",
@@ -417,7 +417,7 @@
         }
       ],
       "end": {
-        "note": "Disponible sur Windows 10 et Windows 11."
+        "note": "Sur Mac : pas d'équivalent intégré. L'appli gratuite Maccy fait pareil (Cmd + Maj + C)."
       },
       "caption": "Copier, aller coller, revenir, recopier, retourner coller… 🔁\n\nAvec Windows + V, tu copies plusieurs choses d'affilée et tu les colles quand tu veux.\n\n📌 Enregistre et active-le tout de suite.\n\n👇 Tu copies-colles quoi le plus souvent au travail ?",
       "hashtags": [
@@ -529,7 +529,7 @@
         }
       ],
       "end": {
-        "note": "Sur certains ordinateurs portables, F4 se fait avec Fn + F4."
+        "note": "Sur Mac : Cmd au lieu de Ctrl (Cmd + 1, Cmd + flèche), et Cmd + Maj + T pour la somme. Sur certains ordinateurs portables, F4 se fait avec Fn + F4."
       },
       "caption": "Excel peut faire une bonne partie du travail à ta place, encore faut-il connaître les bonnes touches 📊\n\nMon préféré : Ctrl + E. Tu donnes 2 exemples, il remplit toute la colonne.\n\n📌 Enregistre et garde-le pour ton prochain tableau.\n\n👇 Tu passes combien de temps sur Excel par semaine ?",
       "hashtags": [
@@ -754,7 +754,7 @@
         }
       ],
       "end": {
-        "note": "Parfait pour les comptes rendus, les idées et les brouillons."
+        "note": "Sur Mac : Cmd + Maj + S."
       },
       "caption": "On parle environ 3 fois plus vite qu'on ne tape 🎙️\n\nGoogle Docs a une saisie vocale gratuite : Ctrl + Maj + S, tu parles, le texte s'écrit.\n\n📌 Enregistre pour ton prochain compte rendu.\n\n👇 Tu l'utiliserais pour quoi ?",
       "hashtags": [
@@ -1377,7 +1377,7 @@
         }
       ],
       "end": {
-        "note": "Parfait pour comparer deux documents ou copier d'un fichier à l'autre."
+        "note": "Sur Mac (macOS 15 et +) : Fn + Ctrl + flèche gauche ou droite."
       },
       "caption": "Deux documents côte à côte, sans jamais toucher les bords des fenêtres 🪟\n\nWindows + flèche gauche ou droite : la fenêtre se cale sur la moitié de l'écran.\n\n📌 Enregistre et teste tout de suite.\n\n👇 Tu travailles sur un ou deux écrans ?",
       "hashtags": [
@@ -1690,7 +1690,7 @@
         }
       ],
       "end": {
-        "note": "Appuie sur « ? » dans Gmail pour voir tous les raccourcis."
+        "note": "Appuie sur « ? » dans Gmail pour voir tous les raccourcis. Sur Mac : Cmd + Entrée pour envoyer."
       },
       "caption": "Ta boîte mail, sans toucher la souris 📬\n\nC pour écrire, R pour répondre, E pour archiver, / pour chercher, Ctrl + Entrée pour envoyer.\n\n📌 Enregistre et active les raccourcis aujourd'hui.\n\n👇 Tu reçois combien de mails par jour ?",
       "hashtags": [
@@ -2150,7 +2150,7 @@
         }
       ],
       "end": {
-        "note": "Sur certains ordinateurs portables, F2 se fait avec Fn + F2."
+        "note": "Sur Mac : Cmd + Tab pour changer de fenêtre, Entrée pour renommer."
       },
       "caption": "Les petits gestes qui font gagner du temps toute la journée ⚡\n\nWindows + E, Alt + Tab, F2 : les raccourcis de base des pros.\n\n📌 Enregistre et utilise-les dès aujourd'hui.\n\n👇 Lequel tu utilises déjà ?",
       "hashtags": [
@@ -2331,7 +2331,7 @@
         }
       ],
       "end": {
-        "note": "Dans Firefox, la navigation privée se fait avec Ctrl + Maj + P."
+        "note": "Sur Mac : Cmd + Maj + N, ça marche pareil dans le Finder et Chrome."
       },
       "caption": "Un raccourci, deux super-pouvoirs ⌨️\n\nCtrl + Maj + N : nouveau dossier dans l'explorateur, fenêtre privée dans Chrome.\n\n📌 Enregistre et teste les deux.\n\n👇 Tu connaissais au moins l'un des deux ?",
       "hashtags": [
