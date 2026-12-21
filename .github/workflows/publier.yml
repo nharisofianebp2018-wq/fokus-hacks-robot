@@ -2,20 +2,13 @@ name: Publier
 
 on:
   schedule:
-    # GitHub lance souvent ces horaires avec plusieurs heures de retard : le robot essaie donc
-    # plusieurs fois, et ne publie qu'une seule fois par jour (le 1er essai qui passe).
-    # Carrousel : essais à 7 h 17, 8 h 47, 10 h 17 et 11 h 47 UTC (heure de Paris = +1 h en hiver).
-    - cron: "17 7 * * *"
-    - cron: "47 8 * * *"
-    - cron: "17 10 * * *"
-    - cron: "47 11 * * *"
-    # Reel : essais à 13 h 17, 14 h 47, 16 h 17 et 17 h 47 UTC.
-    - cron: "17 13 * * *"
-    - cron: "47 14 * * *"
-    - cron: "17 16 * * *"
-    - cron: "47 17 * * *"
-    # Le robot décide lui-même s'il publie ce jour-là (variable RYTHME, "auto" par défaut :
-    # 1 par jour jusqu'au 31 janvier 2027 (variable FIN_QUOTIDIEN), puis lundi, mercredi, vendredi et dimanche).
+    # Horaires de SECOURS seulement (GitHub les lance souvent avec des heures de retard).
+    # Les vraies publications sont déclenchées à l'heure pile par cron-job.org (12 h 30 et 18 h 30, heure de Paris).
+    # Le robot ne publie qu'une fois par jour pour chaque type : un essai de secours après coup ne fait rien.
+    - cron: "45 11 * * *"   # carrousel, secours (12 h 45 Paris en hiver)
+    - cron: "15 13 * * *"   # carrousel, secours
+    - cron: "45 17 * * *"   # reel, secours (18 h 45 Paris en hiver)
+    - cron: "15 19 * * *"   # reel, secours
   workflow_dispatch:
     inputs:
       type:
@@ -31,6 +24,10 @@ on:
         description: "Mode test : tout vérifier sans rien publier"
         type: boolean
         default: false
+      auto:
+        description: "Réservé à cron-job.org (laisser décoché)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,7 +39,7 @@ concurrency:
 jobs:
   publier:
     # Les publications automatiques ne partent que si la variable ROBOT_ACTIF vaut "oui".
-    if: github.event_name == 'workflow_dispatch' || vars.ROBOT_ACTIF == 'oui'
+    if: vars.ROBOT_ACTIF == 'oui' || (github.event_name == 'workflow_dispatch' && github.event.inputs.auto != 'true')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -52,10 +49,10 @@ jobs:
       - name: Publier sur Instagram
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          KIND: ${{ github.event.inputs.type || (contains(fromJSON('["17 13 * * *","47 14 * * *","17 16 * * *","47 17 * * *","30 17 * * *"]'), github.event.schedule) && 'reel' || 'carrousel') }}
+          KIND: ${{ github.event.inputs.type || (contains(fromJSON('["45 17 * * *","15 19 * * *","17 13 * * *","47 14 * * *","17 16 * * *","47 17 * * *","30 17 * * *"]'), github.event.schedule) && 'reel' || 'carrousel') }}
           COUNT: ${{ github.event.inputs.nombre || '1' }}
           DRY_RUN: ${{ github.event.inputs.test || 'false' }}
-          SCHEDULED: ${{ github.event_name == 'schedule' }}
+          SCHEDULED: ${{ github.event_name == 'schedule' || github.event.inputs.auto == 'true' }}
           RYTHME: ${{ vars.RYTHME || 'auto' }}
           FIN_QUOTIDIEN: ${{ vars.FIN_QUOTIDIEN || '2027-01-31' }}
           REELS: ${{ vars.REELS || 'oui' }}
