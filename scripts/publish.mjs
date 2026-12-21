@@ -56,6 +56,11 @@ if (process.env.SCHEDULED === 'true') {
   const r = rythmeDuJour();
   console.log(`Rythme : ${r.info}.`);
   if (!r.ok) { console.log("Pas de publication prévue aujourd'hui."); process.exit(0); }
+  // GitHub lance les horaires automatiques avec des heures de retard : le robot essaie plusieurs fois
+  // par jour, mais ne publie qu'une fois par jour (heure de Paris) pour chaque type.
+  const jourParis = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(d));
+  const deja = (KIND === 'reel' ? reels : published).some((e) => e.date && jourParis(e.date) === jourParis(NOW));
+  if (deja) { console.log(`Déjà publié aujourd'hui (${KIND}) : rien à faire.`); process.exit(0); }
 }
 
 // ---------- API Instagram ----------
