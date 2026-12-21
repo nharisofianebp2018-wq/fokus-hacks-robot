@@ -2,10 +2,18 @@ name: Publier
 
 on:
   schedule:
-    # Carrousel : tous les jours à 11 h 30 UTC (12 h 30 à Paris en hiver, 13 h 30 en été).
-    - cron: "30 11 * * *"
-    # Reel : tous les jours à 17 h 30 UTC (18 h 30 à Paris en hiver, 19 h 30 en été).
-    - cron: "30 17 * * *"
+    # GitHub lance souvent ces horaires avec plusieurs heures de retard : le robot essaie donc
+    # plusieurs fois, et ne publie qu'une seule fois par jour (le 1er essai qui passe).
+    # Carrousel : essais à 7 h 17, 8 h 47, 10 h 17 et 11 h 47 UTC (heure de Paris = +1 h en hiver).
+    - cron: "17 7 * * *"
+    - cron: "47 8 * * *"
+    - cron: "17 10 * * *"
+    - cron: "47 11 * * *"
+    # Reel : essais à 13 h 17, 14 h 47, 16 h 17 et 17 h 47 UTC.
+    - cron: "17 13 * * *"
+    - cron: "47 14 * * *"
+    - cron: "17 16 * * *"
+    - cron: "47 17 * * *"
     # Le robot décide lui-même s'il publie ce jour-là (variable RYTHME, "auto" par défaut :
     # 1 par jour jusqu'au 31 janvier 2027 (variable FIN_QUOTIDIEN), puis lundi, mercredi, vendredi et dimanche).
   workflow_dispatch:
@@ -44,7 +52,7 @@ jobs:
       - name: Publier sur Instagram
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          KIND: ${{ github.event.inputs.type || (github.event.schedule == '30 17 * * *' && 'reel' || 'carrousel') }}
+          KIND: ${{ github.event.inputs.type || (contains(fromJSON('["17 13 * * *","47 14 * * *","17 16 * * *","47 17 * * *","30 17 * * *"]'), github.event.schedule) && 'reel' || 'carrousel') }}
           COUNT: ${{ github.event.inputs.nombre || '1' }}
           DRY_RUN: ${{ github.event.inputs.test || 'false' }}
           SCHEDULED: ${{ github.event_name == 'schedule' }}
