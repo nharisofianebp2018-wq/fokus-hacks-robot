@@ -53,11 +53,18 @@ jobs:
           COUNT: ${{ github.event.inputs.nombre || '1' }}
           DRY_RUN: ${{ github.event.inputs.test || 'false' }}
           SCHEDULED: ${{ github.event_name == 'schedule' || github.event.inputs.auto == 'true' }}
+          GH_SCHEDULE: ${{ github.event_name == 'schedule' }}
           RYTHME: ${{ vars.RYTHME || 'auto' }}
           FIN_QUOTIDIEN: ${{ vars.FIN_QUOTIDIEN || '2027-01-31' }}
           REELS: ${{ vars.REELS || 'oui' }}
         run: |
           if [ "$KIND" = "reel" ] && [ "$REELS" = "non" ] && [ "$SCHEDULED" = "true" ]; then echo "Reels désactivés (variable REELS)."; exit 0; fi
+          # Secours GitHub : jamais la nuit.
+          if [ "$GH_SCHEDULE" = "true" ]; then
+            H=$(TZ=Europe/Paris date +%H%M)
+            if [ "$KIND" = "carrousel" ] && { [ "$H" -lt 1230 ] || [ "$H" -ge 2200 ]; }; then echo "Secours hors horaire ($H) : rien à faire."; exit 0; fi
+            if [ "$KIND" = "reel" ] && { [ "$H" -lt 1830 ] || [ "$H" -ge 2300 ]; }; then echo "Secours hors horaire ($H) : rien à faire."; exit 0; fi
+          fi
           node scripts/publish.mjs
       - name: Mémoriser les publications
         if: always()
